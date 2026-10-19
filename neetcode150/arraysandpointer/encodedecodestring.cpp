@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std; 
 
-// Approach : Find a way to turn a array into string and then be able to reconstruct the array from the string.
+// TODO : Approach : Find a way to turn a array into string and then be able to reconstruct the array from the string.
 // Solution :
 // 1) for each element, calulate the number of letter in it and append it at the start so we know how to reconstruct that element 
 // 2) Put # after every element just to know distiction (optional)
@@ -17,7 +17,7 @@ string encode(vector<string>& strs) {
         encoded_string += "#";
     }
 
-    return encoded_string;
+   return encoded_string;
 }
 
 vector<string> decode(string s) {

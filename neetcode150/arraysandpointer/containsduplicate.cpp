@@ -19,8 +19,22 @@ bool containsDuplicate(vector<int>& nums) {
     return false;
 }
 
+bool containsDuplicate(vector<int>& nums) {
+    int n = nums.size();
+    unordered_set<int> freq;
+    for (int i = 0; i<n; i++) { 
+      if (freq.contains(nums[i])) { 
+          return true;
+      }
+      else { 
+        freq.insert(nums[i]);
+      }
+    }
+    return false;
+}
 
-int main() { 
+
+int main() {
     vector<int> que = {1,2,3,1};
     bool ans = containsDuplicate(que);
     cout << ans << endl;
