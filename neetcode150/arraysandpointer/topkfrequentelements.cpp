@@ -144,7 +144,12 @@ vector<int> topKFrequent(vector<int>& nums, int k) {
         return ans;
     }
 
-
+void main () { 
+    int n = nums.size();
+    for (int i=0;i<n;i++) { 
+        
+    }
+}
 
 int main() { 
     vector<int> nums = {1,1,1,2,2,3};
