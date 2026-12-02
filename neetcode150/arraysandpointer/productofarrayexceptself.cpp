@@ -19,7 +19,6 @@ void printIntArray(vector<int>& nums) {
 // Time Complexity = O(n)   Space complexity - O(n) -- need to optimize space complexity
 vector<int> productExceptSelf_old(vector<int>& nums) {
     int n = nums.size();
-    cout << "size : " << n << endl;
 
     vector<int> prefix(nums.size(), 0);
     vector<int> suffix(nums.size(), 0);
@@ -56,6 +55,8 @@ vector<int> productExceptSelf_old(vector<int>& nums) {
 
     return ans;
 }
+
+
 
 // Approach 2 : Optimized space complexity, use the same ans array to apply the prefix and suffix multiplication.
 vector<int> productExceptSelf(vector<int>& nums) {
