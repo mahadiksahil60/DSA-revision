@@ -26,3 +26,10 @@ void print2DString(const vector<vector<string>>& vec) {
         cout << "\n";
     }
 }
+
+void printIntVector(vector<int>& ans) { 
+	for (int x : ans) { 
+		cout << x << " ";
+	}
+	cout << endl; 
+}
