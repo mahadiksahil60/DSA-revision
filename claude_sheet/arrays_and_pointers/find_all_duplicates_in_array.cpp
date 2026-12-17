@@ -12,7 +12,7 @@ vector<int> findDuplicates(vector<int>& nums) {
 	for (int i = 0; i < n; i++) {
 		int abso = abs(nums[i]); 
 		if (nums[abso-1] < 0)  {
-			ans.push_back(abs(abso)); 
+			ans.push_back(abso); 
 		}
 		else { 
 			nums[abso-1] = -nums[abso-1];
